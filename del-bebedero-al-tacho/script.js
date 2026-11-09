@@ -11,4 +11,13 @@ document.querySelectorAll("[data-link]").forEach(function (a) {
 });
 if (CONFIG.team.length) document.getElementById("team").textContent = "Equipo: " + CONFIG.team.join(", ") + ".";
 if (CONFIG.iaStatement) document.getElementById("ia").textContent = "Uso de IA: " + CONFIG.iaStatement;
+var CONFIG = {
+  links: {
+    video: "https://drive.google.com/drive/folders/15oAFG09AFraul1KrCK7ZSupy1_dz3WYR?usp=sharing",        // enlace público del video
+    historia: "https://twinery.org/2/#/stories/e0c391f1-d05b-4abd-8540-1e7aa184feef/play",     // historia de Twine publicada (HTML)
+    formulario: "https://..."    // formulario anónimo
+  },
+  team: ["Nombre Apellido", "Nombre Apellido"],
+  iaStatement: "Texto honesto sobre si se usó IA, para qué y qué verificó el equipo."
+};
 
