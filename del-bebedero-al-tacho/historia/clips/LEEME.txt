@@ -1,0 +1,3 @@
+Coloquen aquí los clips de la historia interactiva:
+bebedero.mp4, companero.mp4, tacho.mp4, manana.mp4, cierre.mp4
+y sus subtítulos con el mismo nombre en .vtt.

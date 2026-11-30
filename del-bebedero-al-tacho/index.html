@@ -8,6 +8,11 @@
 <meta property="og:title" content="Del bebedero al tacho">
 <meta property="og:description" content="Mira la escena, decide qué harías y súmate: mañana, trae tu tomatodo.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://tnd10-del-bebedero-al-tacho.vercel.app/img/miniatura.png">
+<meta property="og:image:alt" content="Título «Del bebedero al tacho» junto a la ilustración de un tacho con botellas y un tomatodo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E6E7A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='7' width='14' height='23' rx='4' fill='%23E0642B'/%3E%3Crect x='11' y='2' width='10' height='6' rx='2' fill='%230E6E7A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -17,27 +22,25 @@
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <div class="wrap">
   <header class="top">
-    <img src="img/LOGO_UNSA.png" alt="Logo de la Universidad Nacional de San Agustín de Arequipa" width="400" height="170">
-    <span class="tag">Taller de Narrativa Digital - Versión D</span>
+    <img class="logo" src="img/LOGO_UNSA.png" alt="Universidad Nacional de San Agustín de Arequipa" width="1517" height="509">
+    <span class="tag">Taller de Narrativa Digital · Versión D</span>
   </header>
 
   <main id="contenido">
     <div class="hero">
       <div>
         <h1>Del bebedero <span>al tacho</span></h1>
-  
         <p class="lead">Una botella se llena en el bebedero del campus y termina en el tacho de la salida. Míralo, decide qué harías tú y súmate a un gesto pequeño.</p>
         <p class="meta">Toma unos 5 minutos. Funciona en el celular.</p>
         <div class="actions">
-          <a class="btn primary" href="#ruta">Empezar</a>
+          <a class="btn primary" href="#piezas">Empezar</a>
           <a class="btn ghost" href="#compromiso">Ir al compromiso</a>
         </div>
       </div>
-      <figure class="scene" style="margin:0">
+      <figure class="scene">
         <svg viewBox="0 0 320 300" role="img" aria-labelledby="sc-t sc-d">
           <title id="sc-t">Un tacho con botellas de plástico acumuladas y un tomatodo al lado</title>
           <desc id="sc-d">Ilustración de un tacho lleno de botellas de plástico vacías, junto a un tomatodo reutilizable.</desc>
-          <!-- tacho -->
           <path d="M40 120 L60 270 Q61 280 72 280 L168 280 Q179 280 180 270 L200 120 Z" fill="var(--surface)" stroke="var(--fg)" stroke-width="3"/>
           <rect x="32" y="108" width="176" height="16" rx="6" fill="var(--surface)" stroke="var(--fg)" stroke-width="3"/>
           <g stroke="var(--water)" stroke-width="3" fill="var(--water-soft)">
@@ -48,7 +51,6 @@
             <g class="bottle"><rect x="124" y="156" width="34" height="62" rx="9" transform="rotate(70 141 187)"/></g>
           </g>
           <path d="M70 215 h100" stroke="var(--line)" stroke-width="3" stroke-linecap="round"/>
-          <!-- tomatodo -->
           <g>
             <rect x="244" y="96" width="52" height="184" rx="14" fill="var(--accent)" stroke="var(--fg)" stroke-width="3"/>
             <rect x="254" y="74" width="32" height="24" rx="6" fill="var(--surface)" stroke="var(--fg)" stroke-width="3"/>
@@ -63,15 +65,23 @@
       <h2 id="h-ruta">Tres pasos, en este orden</h2>
       <p class="sub">Puedes entrar por el video o por la historia. El compromiso viene al final.</p>
       <ol class="steps">
-        <li><h3>Mira</h3><p>Una escena real en el campus: estudiantes llenan su botella en el bebedero y la botella llega al tacho.</p></li>
-        <li><h3>Decide</h3><p>En la historia interactiva eliges qué hacer con tu botella y ves qué pasa con cada elección.</p></li>
-        <li><h3>Comprométete</h3><p>Respondes una pregunta anónima: ¿traerás un tomatodo esta semana?</p></li>
+        <li><h3>Mira</h3><p>Una escena real en el campus: estudiantes llenan su botella en el bebedero y la botella llega al tacho.</p><a href="#video">Ir al video</a></li>
+        <li><h3>Decide</h3><p>En la historia interactiva eliges qué hacer con tu botella y ves qué pasa con cada elección.</p><a href="#historia">Ir a la historia</a></li>
+        <li><h3>Comprométete</h3><p>Respondes una pregunta anónima: ¿traerás un tomatodo esta semana?</p><a href="#compromiso">Ir al compromiso</a></li>
       </ol>
     </section>
 
     <section id="contexto" aria-labelledby="h-ctx">
       <h2 id="h-ctx">Qué se ve y qué proponemos</h2>
       <p class="sub">Separamos lo que se puede comprobar con los ojos de lo que interpretamos y de lo que pedimos.</p>
+
+      <!-- Dato: se completa en script.js (CONFIG.dato). Si está vacío, este bloque no aparece. -->
+      <figure class="dato" id="dato" hidden>
+        <p class="dato-numero" id="dato-numero"></p>
+        <p class="dato-frase" id="dato-frase"></p>
+        <figcaption class="dato-fuente" id="dato-fuente"></figcaption>
+      </figure>
+
       <div class="layers">
         <div class="layer"><b>Lo que se ve</b><p>Un bebedero, una botella de plástico que se llena y se bebe, y un tacho de la salida con varias botellas acumuladas.</p></div>
         <div class="layer"><b>Lo que interpretamos</b><p>Un gesto pequeño, repetido por muchas personas cada día, se acumula. Nadie hace nada raro: es una costumbre.</p></div>
@@ -83,37 +93,42 @@
       <h2 id="h-piezas">Mira y decide</h2>
       <p class="sub">Las dos piezas se entienden por separado. Ninguna exige haber visto la otra.</p>
       <div class="media">
-        <article class="card">
-          <h3>El video</h3>
-          <p>Una secuencia corta grabada en el campus, con narración y subtítulos. Termina con una frase: “Mañana, trae tu tomatodo”.</p>
+        <article class="card" id="video">
+          <h3>Paso 1 · El video</h3>
+          <p>Una secuencia corta grabada en el campus, con narración y subtítulos. Termina con una frase: «Mañana, trae tu tomatodo».</p>
+          <!-- El reproductor se arma desde script.js (CONFIG.video). -->
+          <div class="player" id="player"></div>
           <details>
-            <summary>Descripción de la escena (texto alternativo)</summary>
-            <p>Estudiantes llenan su botella de plástico en el bebedero del campus. Al salir, tiran la botella vacía en el tacho, donde ya hay varias acumuladas. En otra toma, un compañero que llena su tomatodo dice que lo rellena las veces que haga falta, para no comprar botellas.</p>
+            <summary>Descripción de la escena</summary>
+            <p>Estudiantes llenan su botella de plástico en el bebedero del campus. Al salir, tiran la botella vacía en el tacho, donde ya hay varias acumuladas. En otra toma, un compañero que llena su tomatodo dice que lo rellena las veces que haga falta, para no comprar botellas. Al día siguiente, alguien llena su tomatodo en el mismo bebedero.</p>
           </details>
-          
-          <a href="https://drive.google.com/drive/folders/15oAFG09AFraul1KrCK7ZSupy1_dz3WYR?usp=sharing">Texto del enlace</a>
-          
+          <details>
+            <summary>Transcripción completa</summary>
+            <div class="transcripcion" id="transcripcion"><p>Transcripción pendiente.</p></div>
+          </details>
+          <a class="btn ghost" data-link="videoExterno" href="#">Ver el video en otra pestaña</a>
         </article>
-        <article class="card">
-          <h3>La historia interactiva</h3>
+        <article class="card" id="historia">
+          <h3>Paso 2 · La historia interactiva</h3>
           <p>Es mediodía y tienes sed. Eliges si compras una botella, llenas la tuya o preguntas a un compañero, y luego decides qué hacer con ella. Hay tres finales posibles.</p>
           <details>
             <summary>Cómo se usa</summary>
-            <p>Se abre en el navegador y se maneja tocando o con el teclado (Tab y Enter). Al final puedes volver a empezar y probar otro camino.</p>
+            <p>Se abre en el navegador y se maneja tocando o con el teclado (Tab y Enter). Al final ves el recorrido que hiciste y puedes volver a empezar para probar otro camino.</p>
           </details>
-         
-          <a href="https://twinery.org/2/#/stories/e0c391f1-d05b-4abd-8540-1e7aa184feef/play">Texto del enlace</a>
-          
+          <a class="btn primary" data-link="historia" href="#">Abrir la historia</a>
         </article>
       </div>
     </section>
 
     <section id="compromiso" aria-labelledby="h-comp">
       <div class="pledge">
+        <p class="kicker">Paso 3</p>
         <h2 id="h-comp">Mañana, trae tu tomatodo</h2>
         <p>Es una invitación, no una exigencia. Dinos si te animas a traerlo esta semana.</p>
-        
-        
+        <div class="actions">
+          <a class="btn accent" data-link="formulario" href="#">Responder la pregunta</a>
+        </div>
+        <p class="small">Es anónimo: no pedimos nombre, correo ni código de estudiante. Toma menos de un minuto.</p>
       </div>
     </section>
   </main>
@@ -121,8 +136,9 @@
   <footer>
     <div>
       <h3>Créditos</h3>
-      <p>Producción propia del equipo: video, historia interactiva, textos e ilustración. Universidad Nacional de San Agustín de Arequipa, Ingeniería de Sistemas, Taller de Narrativa Digital.</p>
+      <p>Producción propia del equipo: video, historia interactiva, textos e ilustración. Efectos de sonido de Pixabay, Freesound y Sonilo, según la licencia de cada archivo.</p>
       <p id="team"></p>
+      <p>Universidad Nacional de San Agustín de Arequipa · Escuela Profesional de Ingeniería de Sistemas · Taller de Narrativa Digital 2026-B.</p>
     </div>
     <div>
       <h3>Privacidad y consentimiento</h3>
@@ -130,8 +146,8 @@
     </div>
     <div>
       <h3>Alcance y versión</h3>
-      <p>Es una propuesta estudiantil, no una campaña oficial de la universidad, y no promete resultados ambientales. Versión 1.0 · noviembre de 2026.</p>
-      <p id="ia" style="margin-top:.5rem"></p>
+      <p>Es una propuesta estudiantil, no una campaña oficial de la universidad, y no promete resultados ambientales. <span id="version"></span></p>
+      <p id="ia"></p>
     </div>
   </footer>
 </div>

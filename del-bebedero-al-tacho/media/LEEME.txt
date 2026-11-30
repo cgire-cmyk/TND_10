@@ -1,0 +1,2 @@
+Coloquen aquí el video final (MP4) y sus subtítulos (.vtt).
+Luego escriban sus rutas en script.js (CONFIG.video).
